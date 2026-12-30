@@ -6,5 +6,5 @@
 - 收到设计先按[开发流程](doc/motion-workflow.md)和 [pet-design](skills/pet-design/SKILL.md) 核对层次、复用版本、受影响对象和保留项。直接进入制作或审片时沿用已有结论，缺失时先补齐。可选的 `.local/preferences.md` 和 `.local/reviews/` 仅供本机协作，不复制到公开文件。未经美术监督明确认可不锚定。
 - 按任务读取[参照拆解](skills/pet-pose-reference/SKILL.md)、[制作](skills/pet-motion-author/SKILL.md)、[审片](skills/pet-motion-review/SKILL.md)或[发布检查](skills/pet-release-check/SKILL.md)。从本仓库根目录解析路径。
 - 使用全身姿势、原贴图和默认 20° 俯角。实机观察、推定过渡、独立创作要分开说明。保持桌宠单窗口与自然待机入口。
-- 测试和构建入口统一放在 scripts。常规改动跑 `npm test` 与 `npm run build`，平台检查见 [doc/release.md](doc/release.md)。报告实际跑过的用例。
+- 测试和构建入口统一放在 scripts。常规改动跑 `npm test` 与 `npm run build`，平台检查见 [doc/release.md](doc/release.md)。报告实际跑过的用例。影响 macOS 时提供复测步骤，由仓库所有者在合并前统一本机验收。Agent 的测试记录供所有者复核。
 - 只收录公开代码、文档、技能、原有项目图标及必要的许可和配置。模型、实机画面、录音、生成页面、研究笔记、签名凭据和设备信息留在本机。未经授权不发布。
