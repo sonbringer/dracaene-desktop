@@ -1,5 +1,7 @@
 # 理论与框架
 
+简体中文 · [English](en/framework.md)
+
 从这里判断一项设计涉及哪些层次。动手时按[设计开发与维护流程](motion-workflow.md)查找可复用的版本。术语的增补和引用遵循[文档规范](documentation.md)。
 
 ## 项目术语

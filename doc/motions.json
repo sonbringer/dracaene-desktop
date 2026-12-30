@@ -1,11 +1,15 @@
 {
   "game": "绝区零",
+  "gameEn": "Zenless Zone Zero",
   "character": "德蕾琪娜（小挽昼）",
+  "characterEn": "德蕾琪娜 (小挽昼, the character featured in this demo)",
   "pitchConvention": "桌面镜头以平视为 0°，向下俯视为正。",
+  "pitchConventionEn": "The desktop camera is level at 0°. Positive pitch looks down.",
   "motions": [
     {
       "id": "T02",
       "name": "自然待机",
+      "nameEn": "Natural Idle",
       "type": "motion",
       "scope": "full-body",
       "revision": 1,
@@ -14,33 +18,39 @@
       "loop": true,
       "durationSeconds": 4,
       "inspiration": "参照小挽昼在室内和街头站定时的待机动作。她双手自然垂在裙边，肩膀随呼吸轻轻起伏，偶尔眨眼。",
+      "inspirationEn": "Based on her idle stance indoors and on the street. Her arms rest by her skirt, her shoulders rise and fall gently with her breathing, and she blinks occasionally.",
       "uses": []
     },
     {
       "id": "T03",
       "name": "托腮微笑",
+      "nameEn": "Chin Rest with a Smile",
       "type": "pose",
       "scope": "full-body",
       "revision": 1,
       "status": "approved",
       "defaultPitchDegrees": 20,
       "inspiration": "参照好感剧情「所以说只要拿出气势就…！」中小挽昼聊电影时的神态。她双手轻握成拳，托在下巴两侧，嘴角微微上扬。",
+      "inspirationEn": "Based on the movie conversation in the trust event 「所以说只要拿出气势就…！」. She rests either side of her chin on loosely closed fists, the corners of her mouth turned up slightly.",
       "uses": []
     },
     {
       "id": "T04",
       "name": "持盾站姿",
+      "nameEn": "Shield Stance",
       "type": "pose",
       "scope": "full-body",
       "revision": 1,
       "status": "approved",
       "defaultPitchDegrees": 20,
       "inspiration": "参照小挽昼在游戏中将四瓣花盾立在身侧的站姿。侧身扶盾、另一只手抬至肩旁和脚尖微翘的细节取自她的持盾插画。",
+      "inspirationEn": "Based on her in-game stance with the four-petaled shield upright at her side. The illustration supplies the slight turn toward the shield, the free hand raised beside the shoulder and the lifted toe.",
       "uses": []
     },
     {
       "id": "W01",
       "name": "散步",
+      "nameEn": "Stroll",
       "type": "motion",
       "scope": "full-body",
       "revision": 6,
@@ -51,18 +61,21 @@
       "stepSeconds": 0.5333333333333333,
       "stepsPerLoop": 8,
       "inspiration": "参照同行任务中触发事件后，小挽昼与同伴一起走向目标时的特殊步频。后脚提跟，鞋尖稍留，再贴近地面向前送。该步频仅用于同行事件中的散步。",
+      "inspirationEn": "The distinctive cadence as she walks toward a destination with a companion after an event triggers. The rear heel lifts, the toe lingers briefly and the foot skims forward close to the ground. This cadence is specific to that companion event.",
       "uses": [
         {
           "id": "T02",
           "revision": 1,
           "mode": "partial",
-          "detail": "起步前的站姿与足底基准"
+          "detail": "起步前的站姿与足底基准",
+          "detailEn": "Stance and sole reference before the first step."
         }
       ]
     },
     {
       "id": "D01b",
       "name": "花朵托腮",
+      "nameEn": "Flower Hands",
       "type": "motion",
       "scope": "full-body",
       "revision": 4,
@@ -71,24 +84,28 @@
       "loop": false,
       "durationSeconds": 3.06,
       "inspiration": "双手在下巴两侧展开的手形参照 3.4 开场过场动画，抬手和放下的顺序同时参考剧情中双手托腮的镜头。",
+      "inspirationEn": "The hands fan out beside her chin as in the opening cutscene of 3.4. The order of raising and lowering them also draws on a story shot of her cupping her chin.",
       "uses": [
         {
           "id": "T03",
           "revision": 1,
           "mode": "partial",
-          "detail": "躯干和双臂参数，手形另行求解"
+          "detail": "躯干和双臂参数，手形另行求解",
+          "detailEn": "Torso and both arms. Hand shapes are solved separately."
         },
         {
           "id": "T02",
           "revision": 1,
           "mode": "partial",
-          "detail": "保持待机下半身与落脚点"
+          "detail": "保持待机下半身与落脚点",
+          "detailEn": "Idle lower body and foot placement."
         }
       ]
     },
     {
       "id": "G02",
       "name": "持盾微笑",
+      "nameEn": "Shield Smile",
       "type": "motion",
       "scope": "full-body",
       "revision": 5,
@@ -97,24 +114,28 @@
       "loop": false,
       "durationSeconds": 4.42,
       "inspiration": "参照小挽昼的持盾插画。扶盾站稳后保持头部和手势不动，从平静过渡到插画里的微笑。",
+      "inspirationEn": "Based on the shield illustration. Once steady, she keeps her head and hands still as her neutral expression shifts into the illustrated smile.",
       "uses": [
         {
           "id": "T04",
           "revision": 1,
           "mode": "full",
-          "detail": "站稳后的全身持盾姿势，表情另行计时"
+          "detail": "站稳后的全身持盾姿势，表情另行计时",
+          "detailEn": "Entire settled shield stance with separate expression timing."
         },
         {
           "id": "T02",
           "revision": 1,
           "mode": "partial",
-          "detail": "进入和退出时的身体姿势与表情"
+          "detail": "进入和退出时的身体姿势与表情",
+          "detailEn": "Body pose and expression on entry and exit."
         }
       ]
     },
     {
       "id": "G01",
       "name": "落盾藏身",
+      "nameEn": "Hide Behind the Shield",
       "type": "motion",
       "scope": "full-body",
       "revision": 4,
@@ -123,18 +144,21 @@
       "loop": false,
       "durationSeconds": 3.6,
       "inspiration": "参照小挽昼在战斗中举盾防御的方向。落盾、藏在盾后和收盾的衔接根据桌宠场景推定。",
+      "inspirationEn": "The direction of the guard comes from her in-game combat stance. The transitions between planting the shield, hiding behind it and retrieving it are estimated for the desktop setting.",
       "uses": [
         {
           "id": "T02",
           "revision": 1,
           "mode": "partial",
-          "detail": "待机落脚点与身体起势"
+          "detail": "待机落脚点与身体起势",
+          "detailEn": "Idle foot positions and initial body pose."
         }
       ]
     },
     {
       "id": "S04",
       "name": "坐盾",
+      "nameEn": "Sit on the Shield",
       "type": "motion",
       "scope": "full-body",
       "revision": 4,
@@ -148,18 +172,21 @@
       ],
       "seatedPitchDegrees": 2,
       "inspiration": "坐姿参照角色界面中小挽昼坐在倒扣花盾上的姿势。放盾、落座和起身收盾的衔接根据画面推定。",
+      "inspirationEn": "Based on the character screen where she sits on the overturned flower shield. The transitions as she sets it down, sits, stands up and retrieves it are estimated from the visuals.",
       "uses": [
         {
           "id": "T04",
           "revision": 1,
           "mode": "partial",
-          "detail": "盾牌初始变换与左臂握点参数"
+          "detail": "盾牌初始变换与左臂握点参数",
+          "detailEn": "Initial shield transform and left-arm grip parameters."
         },
         {
           "id": "T02",
           "revision": 1,
           "mode": "partial",
-          "detail": "放盾与收盾时的待机姿势"
+          "detail": "放盾与收盾时的待机姿势",
+          "detailEn": "Idle pose while setting down and retrieving the shield."
         }
       ]
     }

@@ -1,9 +1,11 @@
 ---
 name: pet-release-check
-description: 复核本项目开源候选、公开文件范围、版本、许可和双平台打包证据。用于发布前检查、排除私有素材与凭据、复验干净检出和核对 Windows 回传。
+description: 复核本项目开源候选、公开文件范围、版本、许可和双平台打包证据。用于发布前检查、排除私有素材与凭据、复验干净检出和核对 Windows 回传。 | Check public scope, licensing and build evidence for both platforms.
 ---
 
 # 核对开源候选
+
+简体中文 · [English](SKILL_EN.md)
 
 从仓库根目录读[发布检查](../../doc/release.md)、[贡献指南](../../CONTRIBUTING.md)和[文档规范](../../doc/documentation.md)。涉及设计的版本和依赖时按[理论与框架](../../doc/framework.md)及[开发流程](../../doc/motion-workflow.md)核对。任务默认仅做本地核对。发布、上传、推送、变更远程或签名身份都要另有明确授权。
 

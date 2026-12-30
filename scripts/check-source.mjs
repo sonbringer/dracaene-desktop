@@ -28,7 +28,8 @@ for(const rule of rules){
   if(!/^!\/[\p{L}\p{N}._/-]+$/u.test(rule)||rule.includes('..'))fail('.gitignore','只允许明确路径')
   if(!rule.endsWith('/'))allowed.add(rule.slice(2))
 }
-for(const required of ['LICENSE','README.md','.github/CODEOWNERS','.github/workflows/ci.yml','scripts/check-source.mjs','licenses/three.txt',
+for(const required of ['LICENSE','README.md','.github/CODEOWNERS','.github/workflows/ci.yml','scripts/check-source.mjs','scripts/docs.mjs','doc/i18n.json',
+  'README_EN.md','doc/en/framework.md','licenses/three.txt',
   'licenses/mmd-parser.txt','package-lock.json','desktop/windows/packages.lock.json',...icons.keys()]){
   if(!allowed.has(required))fail(required,'缺少必备条目')
 }

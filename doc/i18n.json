@@ -1,0 +1,505 @@
+{
+  "sourceLanguage": "zh-CN",
+  "entries": {
+    ".github/pull_request_template.md#row1": {
+      "zh": "c256bf9dde6719673ada3443f22dc198ff000c67cafdae1c2437ef068442a79e",
+      "en": "0021ab1ed067f7e35bda59d413b23dfc1be285cb809f2f655696539af96c9f6b",
+      "englishText": "0021ab1ed067f7e35bda59d413b23dfc1be285cb809f2f655696539af96c9f6b"
+    },
+    ".github/pull_request_template.md#row10": {
+      "zh": "9b0edba70efd34c46c3fbd29b01b56378999b7577484cb0fe8050dd9797e52a8",
+      "en": "840128eee7da7a0768ca684e74178bc22be1152788ed8fc82ba32a25f011680f",
+      "englishText": "840128eee7da7a0768ca684e74178bc22be1152788ed8fc82ba32a25f011680f"
+    },
+    ".github/pull_request_template.md#row11": {
+      "zh": "eee93154ce2f5981e36428258f6c2f8c3e7a43338865a212e6f6ad8f0939a3fe",
+      "en": "ea0ed96becbd3047d23e4a5ce5cac27d964576d4d6415c531d51beaa85305897",
+      "englishText": "ea0ed96becbd3047d23e4a5ce5cac27d964576d4d6415c531d51beaa85305897"
+    },
+    ".github/pull_request_template.md#row2": {
+      "zh": "8e149ca1618b8a9fb7d5920daaa0d378e98bd0466134b7acd91ec7587627b63e",
+      "en": "a1f56255b0a6571fc54fb75f79a8dddedc470e9e7af725ebb18287f10339fb0c",
+      "englishText": "a1f56255b0a6571fc54fb75f79a8dddedc470e9e7af725ebb18287f10339fb0c"
+    },
+    ".github/pull_request_template.md#row3": {
+      "zh": "2b21fa91cac1fb902372e60ba2753673f0eb96c939383818564af2ce2d6b08bc",
+      "en": "7140f4f19dec525960aabacb5741a125876c7d85f8cfa9c899cc8880651ddf61",
+      "englishText": "7140f4f19dec525960aabacb5741a125876c7d85f8cfa9c899cc8880651ddf61"
+    },
+    ".github/pull_request_template.md#row4": {
+      "zh": "3a620f834c3df5251b8edd6bdd6741ee42033dc3a4e4bfa9882b30dcca0e3982",
+      "en": "df5b532487519f077b787517c874392cb86139c2c67e22f0e5279e6b99c6476f",
+      "englishText": "df5b532487519f077b787517c874392cb86139c2c67e22f0e5279e6b99c6476f"
+    },
+    ".github/pull_request_template.md#row5": {
+      "zh": "facc5573e3540462a1db83cb941e803c6fed64f3b43d152be0d15f2dbcae0d17",
+      "en": "ba9d0c953b7b51839b4f7a6f52ef630c49378f96333a738cc5f20dd99c05fde0",
+      "englishText": "ba9d0c953b7b51839b4f7a6f52ef630c49378f96333a738cc5f20dd99c05fde0"
+    },
+    ".github/pull_request_template.md#row6": {
+      "zh": "812e8f7be76023915953bf4b1c862dea6d9b9142952d348686a085c280aca576",
+      "en": "b82feef6dbd662486674782318de85f8777f2b5befa5209d40a18854a55ecd3a",
+      "englishText": "b82feef6dbd662486674782318de85f8777f2b5befa5209d40a18854a55ecd3a"
+    },
+    ".github/pull_request_template.md#row7": {
+      "zh": "9daeafd8223074858f07a0abcc7a77e28aef11990502c9694337ba1d926b4c7e",
+      "en": "0c6a06dbf043a8f6f16a3a995c7d0fe4e6512fe34092ae4219d9ca341ce6ac06",
+      "englishText": "0c6a06dbf043a8f6f16a3a995c7d0fe4e6512fe34092ae4219d9ca341ce6ac06"
+    },
+    ".github/pull_request_template.md#row8": {
+      "zh": "abdd25dd505a6e7c8b8d14b75cfddf5d71818fc8c765f5d6c7cedbc7603d9c27",
+      "en": "3a84fef445786646f014867a5488682e43945917acd3ae793a536b143991bb1c",
+      "englishText": "3a84fef445786646f014867a5488682e43945917acd3ae793a536b143991bb1c"
+    },
+    ".github/pull_request_template.md#row9": {
+      "zh": "a4db24449702c2ba6bad58f2b515d9cb68d2f3140f2cf6e148a81977edcad515",
+      "en": "531ad6e9560ba985e4e0a29bfe1ea79ce05e7bb46c668fa831723b3b4c57722a",
+      "englishText": "531ad6e9560ba985e4e0a29bfe1ea79ce05e7bb46c668fa831723b3b4c57722a"
+    },
+    "AGENTS.md": {
+      "zh": "86a2016933db671e14e1786a6e2cf1f0ae52922da3b2632e62587c1ab82488a0",
+      "en": "02858a34ac7643d6263960f90cf9efae88cd26b7e705f863b5210a8763067d15",
+      "englishText": "c4bb938def8444a734aab7c9aab78d0d165e43fbb88f0620501654d22b4e5c14"
+    },
+    "CHANGELOG.md": {
+      "zh": "aba0f6e369cce554224b972a761a9857627afcfaafb973ef81a78c048122a90a",
+      "en": "f538076d63f749042ff17d0260cb0cb8f2b2488b7061b1ae61d8957fb8435ef4",
+      "englishText": "381c85b8e2f648f5820a4dd95ed2cd34378e674e971e0ed5dd03b2d7d9dbab31"
+    },
+    "CONTRIBUTING.md": {
+      "zh": "d2b7059b6e7a1b8ee45856d012c4f1e6f78df04d8f294b4555190498b8e7318e",
+      "en": "139fa592c5767cf031afe38670e1244f851bd94198015f7cf1dd95f30fa87e1e",
+      "englishText": "9c0ac631092ec12e555a41f8d0fc033045c2b7a6c0bd8d98e005d100a6d963e6"
+    },
+    "README.md": {
+      "zh": "550b9080474888b3b708adb1d5e215fcb54ba0655f95bb21d00ad9c7991501e7",
+      "en": "f5871fce88cc68fbf64db55661fb2532a67c093cc53f974d8e30b2c6b126a8a4",
+      "englishText": "f28177d46d1b1d19c9be4c274ae7d0c8405e4c15ba6bc4eaa89493bc126f7a05"
+    },
+    "SECURITY.md": {
+      "zh": "fa356d85fe4fe50344a090d61a25c653ffd900b15ae126af7e637161900d0c9c",
+      "en": "1ea41efb5855def0a248ad200408d85129634fef5272977c702a2fdb5875a37d",
+      "englishText": "8cac890236859e3ed6e7d5051c18b49ce44e49f5b8ca96dd5498ee3a2c837ea7"
+    },
+    "THIRD_PARTY_NOTICES.md": {
+      "zh": "4325b224ed717cbe17254ae2f42f41773e43b7601d8e786351e013c5771267b2",
+      "en": "fbaa4fb3df8ade4c987395f1e071347b185074e2079fc652d47a1fb6dee98ff9",
+      "englishText": "51894e97b5a82a646045730746395373b4a74964d4b1ed4a957ce2c21a655b75"
+    },
+    "doc/art-direction.md": {
+      "zh": "2bdcab7a08d5e41f60f5aa28a750e43a12540f4219b500cea4178d6adbabf97b",
+      "en": "daad4415fdbfeabb33903b6dae796eeaca0eb7411541ced759bad8c213f78bd1",
+      "englishText": "31fd1cf6d7fc955814139c3d183f686100a849b21940dee2870e0e3d38273e62"
+    },
+    "doc/character.json#behaviors.charm_way_out.description": {
+      "zh": "2236e46578d8579bdb2664e1e514029f6d66eaf0b6980e34857f79e3a25c8428",
+      "en": "39409287ec95cceed591583a432ab6ed4bf73aa6903da857939ca8e58f46f0c8",
+      "englishText": "39409287ec95cceed591583a432ab6ed4bf73aa6903da857939ca8e58f46f0c8"
+    },
+    "doc/character.json#behaviors.charm_way_out.name": {
+      "zh": "804dd78da760acc1f5331c4f601dee0f3accdc344f2d75630017d016cb683d85",
+      "en": "c076ddd1ab1b5124c362740d01e616fcbda183b9289431956db685e4a9a316cf",
+      "englishText": "c076ddd1ab1b5124c362740d01e616fcbda183b9289431956db685e4a9a316cf"
+    },
+    "doc/character.json#character": {
+      "zh": "f40cc136fb651b2ccbca11cb27c4138733a6ce62b2db00139320e889b9d11560",
+      "en": "73adc152c4ee1c620bfd77de1da412f18ab0c74559f91432812ae3ac2e171fdb",
+      "englishText": "73adc152c4ee1c620bfd77de1da412f18ab0c74559f91432812ae3ac2e171fdb"
+    },
+    "doc/character.json#features.emotionally_intelligent.description": {
+      "zh": "1ad19ba39050e68ef007fd41aa52f148549938b6481a93039ae11ce1ca50565d",
+      "en": "94a1b79ac8184c668f33121cbc81b6fdf8b3a541256b223bdf12007d6f3d04bb",
+      "englishText": "94a1b79ac8184c668f33121cbc81b6fdf8b3a541256b223bdf12007d6f3d04bb"
+    },
+    "doc/character.json#features.emotionally_intelligent.name": {
+      "zh": "b03b20d4b0147656739fa649835c2b49a5472746cc2a85db1aca48af630a8a9b",
+      "en": "94d53a268cea314a5bf701eff75f33223aab014885eddab52f4cb94d7eb82b3c",
+      "englishText": "94d53a268cea314a5bf701eff75f33223aab014885eddab52f4cb94d7eb82b3c"
+    },
+    "doc/character.json#features.guardian.description": {
+      "zh": "0e052c9bd6dcd6f45e89ab381c937fb5a0472d5f9315d086dbaae9fb5639588c",
+      "en": "2650e041723fc6474074210abe0bc3c132a2a3f747446cb3eaa396eb0989078e",
+      "englishText": "2650e041723fc6474074210abe0bc3c132a2a3f747446cb3eaa396eb0989078e"
+    },
+    "doc/character.json#features.guardian.name": {
+      "zh": "13049d52f412b87e49c6f17bd108bd44e6c8be8b90e037fd41eea67fd9ab85a7",
+      "en": "11bc7d23e8f5fbbe8f168d6375427135d77b0b954d585659a0b500302e649f1f",
+      "englishText": "11bc7d23e8f5fbbe8f168d6375427135d77b0b954d585659a0b500302e649f1f"
+    },
+    "doc/character.json#features.maternal.description": {
+      "zh": "08f340fb04ca0c177adadc5f8628341d0a3bf5238be7f8bca56ad8c44c9bf9f1",
+      "en": "201cd164ebf9cc2c5732350656303801a6c3faa2f65157314bd7cf6b747da547",
+      "englishText": "201cd164ebf9cc2c5732350656303801a6c3faa2f65157314bd7cf6b747da547"
+    },
+    "doc/character.json#features.maternal.name": {
+      "zh": "78fc0e28fd8c7c2c7de9ba705af27b3719bb92030b40027cbe9a1646c902efd0",
+      "en": "d4c46eebfb5a4acbc9a5e1180f711dda64578ee6f907dfb121dbe7e78b132a04",
+      "englishText": "d4c46eebfb5a4acbc9a5e1180f711dda64578ee6f907dfb121dbe7e78b132a04"
+    },
+    "doc/character.json#features.mischievous.description": {
+      "zh": "e9da2f6e2eac8e3b03d4d572af94248380b51212e253de3303ca445f46689b11",
+      "en": "78cf5ac6bed5608c970cc05387d6d4b3d6d412d0a6b000d66699da1fcfc63706",
+      "englishText": "78cf5ac6bed5608c970cc05387d6d4b3d6d412d0a6b000d66699da1fcfc63706"
+    },
+    "doc/character.json#features.mischievous.name": {
+      "zh": "937421b44abe050f08b3500f1801f2ee4d435b8deab0f6020060ec90a2374a11",
+      "en": "0b8d59b50313d60f730bfecffee82027adcc41aa702b28ee58e67943df71d0cc",
+      "englishText": "0b8d59b50313d60f730bfecffee82027adcc41aa702b28ee58e67943df71d0cc"
+    },
+    "doc/character.json#features.playful.description": {
+      "zh": "a951b03959883c490c447630b8e1d4f13fe5906845e1af99ac8413ef4f199b60",
+      "en": "d69238aa2aa4cb7ede23ec4ec734688097e25518e9d4ca830b2efd6a1fe926d8",
+      "englishText": "d69238aa2aa4cb7ede23ec4ec734688097e25518e9d4ca830b2efd6a1fe926d8"
+    },
+    "doc/character.json#features.playful.name": {
+      "zh": "14ca3671005b5aa7fc41e9af522cd97c4b9d6d814b4291ac90509cf56bdef259",
+      "en": "369835e26da27ad3b5b33cd4a8f83423f7cd9d468a419d8bf9a2ca2391dcd3d5",
+      "englishText": "369835e26da27ad3b5b33cd4a8f83423f7cd9d468a419d8bf9a2ca2391dcd3d5"
+    },
+    "doc/character.json#game": {
+      "zh": "b1110352c9c21d881d21ceadab9412fb083268e2a11048b4d7abd71940dc1b2e",
+      "en": "bdeaedde52780edab6aee78a3032149b8fdc4eba7d20663e0a382b3b2d07c6dd",
+      "englishText": "bdeaedde52780edab6aee78a3032149b8fdc4eba7d20663e0a382b3b2d07c6dd"
+    },
+    "doc/character.json#perspective": {
+      "zh": "3d92f3632ae098452cc2c9161e68340e932628ea0ea78d0f1166198ea464c901",
+      "en": "4ac243110d83d99ede7c0fc4abeb9ff080acf44fc1cf296b6bce431620f5ced0",
+      "englishText": "4ac243110d83d99ede7c0fc4abeb9ff080acf44fc1cf296b6bce431620f5ced0"
+    },
+    "doc/desktop.md": {
+      "zh": "ae72ae3292d3a30017d2f366aa1d97a09a83f1f3a51637ee8882a005e5f8e546",
+      "en": "cd63e7168852082d211f069f5f4e8b9207763d32ba0615fc403904aa2ad85734",
+      "englishText": "5915461b3fe07789d1242cc86ec061aff3508bf605f174be46779a62eacdd416"
+    },
+    "doc/documentation.md": {
+      "zh": "0d001f2983b68eedf233e233309a040b23a6b9dd2f544ebb870d15eb70ae79d5",
+      "en": "b65ef33ac948c6351513dee831458b3cbcb44ee71a9bbc19910993fed7363dd7",
+      "englishText": "7011bdb843579ea97f935a894f1ff010403dc6d3520a63a32a9ad02e1454a696"
+    },
+    "doc/framework.md": {
+      "zh": "166f6d960e2bdc717f3aae942231ace5518cec4c417b198aee6d805575bc8309",
+      "en": "3b6382fc9f7ebae5bbebec57c21f8287fa8381cd2ed963c77d2bfea377361aa2",
+      "englishText": "a2e8ea48b7ae0ec8c39d9df14c01f344ee8463b988b7efb8755429baf457ed48"
+    },
+    "doc/modeling.md": {
+      "zh": "71193ac953fb3eadbb447dbcbda704ed60d62c14a0db7b835fa0039e449a5d1a",
+      "en": "9747423e062d20e3c464e210056ac774b7beaed10efcf168366c0060dfbd508a",
+      "englishText": "440ba374882662b89f5023416f4cd48e44615b4afeb1a2e9ae5a8f367f2a0a44"
+    },
+    "doc/motion-workflow.md": {
+      "zh": "01fbbf4ae5ca893c57b7fac1b0fe3fb9f21ed06dda0201c5dde63ea949e50067",
+      "en": "ec417c2cf7aa6ddea89fa2679d0817419a09b59b238a370096c8888a1ec9d17d",
+      "englishText": "37b56466ede4fc3f6de7d160fa8e669293a45f9dd26cd105f665236f96c13b98"
+    },
+    "doc/motions.json#character": {
+      "zh": "f40cc136fb651b2ccbca11cb27c4138733a6ce62b2db00139320e889b9d11560",
+      "en": "73adc152c4ee1c620bfd77de1da412f18ab0c74559f91432812ae3ac2e171fdb",
+      "englishText": "73adc152c4ee1c620bfd77de1da412f18ab0c74559f91432812ae3ac2e171fdb"
+    },
+    "doc/motions.json#game": {
+      "zh": "b1110352c9c21d881d21ceadab9412fb083268e2a11048b4d7abd71940dc1b2e",
+      "en": "bdeaedde52780edab6aee78a3032149b8fdc4eba7d20663e0a382b3b2d07c6dd",
+      "englishText": "bdeaedde52780edab6aee78a3032149b8fdc4eba7d20663e0a382b3b2d07c6dd"
+    },
+    "doc/motions.json#motions.D01b.inspiration": {
+      "zh": "b21d5f37ff1f798d4636dcee3bb564b0d033464b00e78feba9b0430d968699a9",
+      "en": "14dcd0398baa6db7b300a5ff79bf938eb185934158f45458e598b631bf163e67",
+      "englishText": "14dcd0398baa6db7b300a5ff79bf938eb185934158f45458e598b631bf163e67"
+    },
+    "doc/motions.json#motions.D01b.name": {
+      "zh": "866b064425b4d27f790b1b0de870072ee345ae1105ada90751595d76bbcaf463",
+      "en": "76c8ade0b638e4ed7e6338381dc0d6b99a09852e540efb3627ed31ac28f346e7",
+      "englishText": "76c8ade0b638e4ed7e6338381dc0d6b99a09852e540efb3627ed31ac28f346e7"
+    },
+    "doc/motions.json#motions.D01b.uses.T02.detail": {
+      "zh": "2c2664312ba5e320a7e9ff14a82910ac67410b7dd6c2dc74637f852607d51cd4",
+      "en": "a1f04b610b3f884b3ff30585f2e849c7e6a92d976e77f2949bcca9295ed6dab6",
+      "englishText": "a1f04b610b3f884b3ff30585f2e849c7e6a92d976e77f2949bcca9295ed6dab6"
+    },
+    "doc/motions.json#motions.D01b.uses.T03.detail": {
+      "zh": "e69bf135499c3a8478606f2e2e9e432730d0297fb112a62d78f89518f5e37aac",
+      "en": "3aa3a12ef0919f1f8a5d562fb9e06416876f01d004ccc48261ce164902fed3e2",
+      "englishText": "3aa3a12ef0919f1f8a5d562fb9e06416876f01d004ccc48261ce164902fed3e2"
+    },
+    "doc/motions.json#motions.G01.inspiration": {
+      "zh": "6bd9f66aed9d26b74a6584eb48fc9f1c062281b5dbc9b448a736cbfd89c79e9c",
+      "en": "45fdbf4939f3bdc3217dd2e081b3ba56a298871d7687d14485038e31ac88b507",
+      "englishText": "45fdbf4939f3bdc3217dd2e081b3ba56a298871d7687d14485038e31ac88b507"
+    },
+    "doc/motions.json#motions.G01.name": {
+      "zh": "9f3c3bf4f25e0ae70c2e66b32d947f2b881c0fe97d35977281797d3b6f0ee21a",
+      "en": "f7cd5ac2ddc1629f4436b45fdbee7bbeadad7003c5e5ba1db4fad16295f5452a",
+      "englishText": "f7cd5ac2ddc1629f4436b45fdbee7bbeadad7003c5e5ba1db4fad16295f5452a"
+    },
+    "doc/motions.json#motions.G01.uses.T02.detail": {
+      "zh": "2647873f8e41f87ca4a424efeb8b3f83abf5647148ad708a4f1af68f20894e85",
+      "en": "adb9abf0a713ce8dcb09862ab73d39b4cda92ed21d6742d3e96f9b7e47630ca2",
+      "englishText": "adb9abf0a713ce8dcb09862ab73d39b4cda92ed21d6742d3e96f9b7e47630ca2"
+    },
+    "doc/motions.json#motions.G02.inspiration": {
+      "zh": "17db4398609c7e9b03fcfa9fc0c5d3db74f25e2b09bf858c2ddbbece69629ae0",
+      "en": "14209784dd7a24608d13b3e263913355da7f6438806fe1f17ef06602148e1138",
+      "englishText": "14209784dd7a24608d13b3e263913355da7f6438806fe1f17ef06602148e1138"
+    },
+    "doc/motions.json#motions.G02.name": {
+      "zh": "8e0986051971d52fd1afbf2c60722143f25fa18791f690809aef546199ddd0d2",
+      "en": "75066c9fd0019ca73498647eb0b662e6cd48df6ffb594f0b4b583d61b02ff3a3",
+      "englishText": "75066c9fd0019ca73498647eb0b662e6cd48df6ffb594f0b4b583d61b02ff3a3"
+    },
+    "doc/motions.json#motions.G02.uses.T02.detail": {
+      "zh": "c97ae4e4d6819968e443ec50140503d15e17bbd7330f0c2b882b43a810e2c600",
+      "en": "6ee4ec8712030714789fcd0e3ea9d530922c23070752968893d0f4b9ecbf39e1",
+      "englishText": "6ee4ec8712030714789fcd0e3ea9d530922c23070752968893d0f4b9ecbf39e1"
+    },
+    "doc/motions.json#motions.G02.uses.T04.detail": {
+      "zh": "882880be6372f5ec627fbbe16d179df510b6ceb15825c51cfd2b0d649d8f64ab",
+      "en": "97c3c47b2fc1be113a90593e76b6f258418a4f52d94166d372b5bd845ae66993",
+      "englishText": "97c3c47b2fc1be113a90593e76b6f258418a4f52d94166d372b5bd845ae66993"
+    },
+    "doc/motions.json#motions.S04.inspiration": {
+      "zh": "0a803f268da9dee0fae54050188cd05b02f7b847f2096c51653817d5cc9ee80a",
+      "en": "69e564a49354737fc5adb4d2fe32fcf1a58a8694cf763e784344d2ba17763665",
+      "englishText": "69e564a49354737fc5adb4d2fe32fcf1a58a8694cf763e784344d2ba17763665"
+    },
+    "doc/motions.json#motions.S04.name": {
+      "zh": "901f423620dfc0fc086cb03a12848480c35dc0aabb3c07858eb407d2d3803d24",
+      "en": "f30204c39f95f67c6c160f99e7d7fdf02d9a1afdfb7a46bdb1c359ac6dba609c",
+      "englishText": "f30204c39f95f67c6c160f99e7d7fdf02d9a1afdfb7a46bdb1c359ac6dba609c"
+    },
+    "doc/motions.json#motions.S04.uses.T02.detail": {
+      "zh": "c845f64003d70699ecd86b9a11792342a280413afafb9094f984a7f78aae3a25",
+      "en": "a565b07502582028ee15a87ff2da3809a7cf5497fd17ad0dc3ba3c6ca855c612",
+      "englishText": "a565b07502582028ee15a87ff2da3809a7cf5497fd17ad0dc3ba3c6ca855c612"
+    },
+    "doc/motions.json#motions.S04.uses.T04.detail": {
+      "zh": "19a438e5dba0fc3c3f23a210d70e47bc3f986092097f643e26555f394b80ccc3",
+      "en": "b07374e6dcffeac66b860b85e20764f551e914e0c13826abf81ca8c762dde1ab",
+      "englishText": "b07374e6dcffeac66b860b85e20764f551e914e0c13826abf81ca8c762dde1ab"
+    },
+    "doc/motions.json#motions.T02.inspiration": {
+      "zh": "09dd2ca6f1ec597ddb498311e57d344cbfcfbbf32766b71af360c8cc32ab39af",
+      "en": "7fb45248c5cd1b72703e651397bf8a0c636390a7d2093df3dcb0d2091b0d0fae",
+      "englishText": "7fb45248c5cd1b72703e651397bf8a0c636390a7d2093df3dcb0d2091b0d0fae"
+    },
+    "doc/motions.json#motions.T02.name": {
+      "zh": "c906db756450dc0d6204f805f0a8ea8d53540b37a1d94ac4fdc7da2a64b65f1e",
+      "en": "97d019f5ff2be673a8b4c2e033be55538cfed44df76bbdb88fd845a56746b7a4",
+      "englishText": "97d019f5ff2be673a8b4c2e033be55538cfed44df76bbdb88fd845a56746b7a4"
+    },
+    "doc/motions.json#motions.T03.inspiration": {
+      "zh": "82ae7f2625fba64be5778244f1febcd71677b2f543c72da456583971611af1e6",
+      "en": "feb1d94ce47276c305c46f87c2f6374eefd4866e8a50a5a5ae9989a1324e9af5",
+      "englishText": "feb1d94ce47276c305c46f87c2f6374eefd4866e8a50a5a5ae9989a1324e9af5"
+    },
+    "doc/motions.json#motions.T03.name": {
+      "zh": "d597950e3b83a80bbc0ee9834c48e33ffe12a548ba62bc422c1b848c58449a21",
+      "en": "978013e6c4f1cba270c64d7d83297809e2bdfbdcdc4a1952b12598912082e585",
+      "englishText": "978013e6c4f1cba270c64d7d83297809e2bdfbdcdc4a1952b12598912082e585"
+    },
+    "doc/motions.json#motions.T04.inspiration": {
+      "zh": "b95c09fa854800a13b36586a3e2985165ed949637696ba649ad14a5f87015fa6",
+      "en": "68f1ae980fa6aca4cf230700070dca9137c40e3c98b104352a86074e947e86a7",
+      "englishText": "68f1ae980fa6aca4cf230700070dca9137c40e3c98b104352a86074e947e86a7"
+    },
+    "doc/motions.json#motions.T04.name": {
+      "zh": "209508624b7388d4bc0628e8a942dab5580bda56fd138b045c39c097ece7e84f",
+      "en": "7af9a190e90617919bcec9c7acbabb867d2d7d56f0d4b9f0f54f0e180e2d7b35",
+      "englishText": "7af9a190e90617919bcec9c7acbabb867d2d7d56f0d4b9f0f54f0e180e2d7b35"
+    },
+    "doc/motions.json#motions.W01.inspiration": {
+      "zh": "14bf6aec92aefc8818457236c56063d66d1a62039eb7bdf3b0d8216b4f43cb74",
+      "en": "5ef20450ab29b4dc2f1648619863a51a74a5119fcc95a193b08c068c9a6abca7",
+      "englishText": "5ef20450ab29b4dc2f1648619863a51a74a5119fcc95a193b08c068c9a6abca7"
+    },
+    "doc/motions.json#motions.W01.name": {
+      "zh": "d4e25a7e386b88087d66711ea3f03320166ae9c7720af0a8653337df1560b840",
+      "en": "634e7f395a9fda05901b35489a9a52b488ef3bab80fa465a3c3dcd0b7b1cf7dc",
+      "englishText": "634e7f395a9fda05901b35489a9a52b488ef3bab80fa465a3c3dcd0b7b1cf7dc"
+    },
+    "doc/motions.json#motions.W01.uses.T02.detail": {
+      "zh": "b78ade2b59618b88fca09b9b96db16782d4701ea9bec2571012b7d5cd6dec3c1",
+      "en": "04a3b51d3ba56ad7f3d822ecc7edb93399f8730032512a6fb4979c2e55b436d7",
+      "englishText": "04a3b51d3ba56ad7f3d822ecc7edb93399f8730032512a6fb4979c2e55b436d7"
+    },
+    "doc/motions.json#pitchConvention": {
+      "zh": "09e8f4d00e1a96adcf8036887c17b55b1c0c605c96e39fb9497c82914f9aad59",
+      "en": "59cd7908fba45cbdc1da692048eefd59e724e2138a9a30247e6b8a6eefd2620a",
+      "englishText": "59cd7908fba45cbdc1da692048eefd59e724e2138a9a30247e6b8a6eefd2620a"
+    },
+    "doc/preferences.example.md": {
+      "zh": "f4e580b5cbba50b9872546cc5a38bb9ae97594a9aa7c9d93518577bb03f4466f",
+      "en": "a59800bae9a6bb428bb11187b82796dbe995cd6b6ad4ed2c36c9a91fb31ca751",
+      "englishText": "e4c3364abada4c9c5599bc90bcb2e5055c1cc38684fc78e3fb9a0907275aaa96"
+    },
+    "doc/release.md": {
+      "zh": "03ff0c4fc5607dfeea27773a182af2effff4cac696c060438371607741a40bb9",
+      "en": "5fc4464c3f3bb1d23238bf5938afc03ee7172ee306ff74a279463a5fdc4acc0d",
+      "englishText": "1f367c09bceef25a23197c0f3c6badb18e5496e207b87690e4617a91fe426a20"
+    },
+    "doc/review-template.md": {
+      "zh": "70e57c1483173ddec150f237a59c9752e8dd3319831e8ffabb64e91cc96f054f",
+      "en": "d3f848b8a06623a0cee5827e6731934fd28354b10e3fa979f32440678fa6588f",
+      "englishText": "d9f5f265b79c6370c0ac310dbbcdc81dabc6accf97b9f4d5f5d299aa1384c610"
+    },
+    "doc/windows.md": {
+      "zh": "a26f0bc36c70625656542f041df4c9d6df2cf47449667b2e232e74a6e4198c53",
+      "en": "9ca58c69a7f34b0c05eaf7cdb355f2d608019f30a39c4a90a2bb485ba8338ff1",
+      "englishText": "2bcc0a72ba6630666a3a3cadbac1b9b2a61bf21d2214cc329826f1821eba3d38"
+    },
+    "skills/README.md": {
+      "zh": "e4efbfccf5724c4f000fad96a7300ad9ae212be514965d820216f316982d6754",
+      "en": "2a24df4d989ee6308a611da23443edb8aa786384013282e751848c29f9bf8d65",
+      "englishText": "2637ab79c50049e4862df7543ac7a613b595a264de5e4ecfbf10ec7ab0abe699"
+    },
+    "skills/pet-design/SKILL.md": {
+      "zh": "6c7bbf9e1b8ef4acaa225cd5975d586200c2fa07f2b98f9bbce0e6b3ca0666c9",
+      "en": "656b7a7399ab55149ca1948112ca0ee97a6ef462802214d2206dea018800e12b",
+      "englishText": "a68a85a982aacff26b413cb9f80d4c3275ec15ead3e7a1fa5e0b857fe13880d9"
+    },
+    "skills/pet-design/SKILL.md#description": {
+      "zh": "19657f0d74a4d57b3271b9b15a721dbd5bc5d0b9b70fbab477888b8ef975d9ff",
+      "en": "304947e32e9b2bd2445c35f0a401791eb04862fcea9ab09b97dc3a92c576dcc4",
+      "englishText": "304947e32e9b2bd2445c35f0a401791eb04862fcea9ab09b97dc3a92c576dcc4"
+    },
+    "skills/pet-design/agents/openai.yaml#default_prompt": {
+      "zh": "1f8aeba334b5f8894b038e3245f534982f4c4cd40a43f7c83f7588c6927963b8",
+      "en": "8f9703d78317ca1423a09113cb357ecb6f47c530e456e5ef364501ea729010d0",
+      "englishText": "8f9703d78317ca1423a09113cb357ecb6f47c530e456e5ef364501ea729010d0"
+    },
+    "skills/pet-design/agents/openai.yaml#display_name": {
+      "zh": "3f7fd96a42265b8dda3706f1e3e7476ea0fdc88dc10a2aff3909d0677b14650f",
+      "en": "4748aa0637c58479130e16c70c98fb137b3e79ddd81ca8dc1d4a59c0ef451564",
+      "englishText": "4748aa0637c58479130e16c70c98fb137b3e79ddd81ca8dc1d4a59c0ef451564"
+    },
+    "skills/pet-design/agents/openai.yaml#short_description": {
+      "zh": "8f8444e71ba72b850021790101b94eac317052113913879ac386f1e6afc97ecb",
+      "en": "664722b9a295a2acc774a82686197529c4f5400c84e926c42a86109ed04e5e63",
+      "englishText": "664722b9a295a2acc774a82686197529c4f5400c84e926c42a86109ed04e5e63"
+    },
+    "skills/pet-docs-sync/SKILL.md": {
+      "zh": "ef9c729b798be486326d8d0a9ee7ea9dc28a6276f64e85cf039d464b3531ef2c",
+      "en": "418696f584c68eb83ca5c2edf1f309c9e992bdcf01406750e0a46420182598b7",
+      "englishText": "59e9259470a85b88330df1d330afcd42458bd705515215f5d743feda265fac91"
+    },
+    "skills/pet-docs-sync/SKILL.md#description": {
+      "zh": "ee4474d79fa51782bd3519ba721bba796da2128d665884a89845e510ec2ad535",
+      "en": "53550e14f28cda9cb17cc778b309a49c8b3fe1239d2182737279d90d30609dec",
+      "englishText": "53550e14f28cda9cb17cc778b309a49c8b3fe1239d2182737279d90d30609dec"
+    },
+    "skills/pet-docs-sync/agents/openai.yaml#default_prompt": {
+      "zh": "5ec6ea550cdbdc53a85649cd3be48f66f4f73b38aa67ad77ceae92207d7adfe2",
+      "en": "cd065b636416c5607ff49ce1503189122c7318999f84cb26f49facbe12809e9f",
+      "englishText": "cd065b636416c5607ff49ce1503189122c7318999f84cb26f49facbe12809e9f"
+    },
+    "skills/pet-docs-sync/agents/openai.yaml#display_name": {
+      "zh": "f255889a85a638dc99b547f20b68b0fc928b22727d2da0e1b2235515186c0957",
+      "en": "481e00871a246e48b44f6cd7f8a946d41a6ed8808fb3568af6fb86faba0c5b07",
+      "englishText": "481e00871a246e48b44f6cd7f8a946d41a6ed8808fb3568af6fb86faba0c5b07"
+    },
+    "skills/pet-docs-sync/agents/openai.yaml#short_description": {
+      "zh": "e5d479b7b3a938510bef121f54f2fb782ea231e41d5d1d99dc7bd6fbf741c0a3",
+      "en": "d84eec64df54265be7e1d8000ccd2ac4b6bc09b452dd5cdc75b5f48297ad752c",
+      "englishText": "d84eec64df54265be7e1d8000ccd2ac4b6bc09b452dd5cdc75b5f48297ad752c"
+    },
+    "skills/pet-motion-author/SKILL.md": {
+      "zh": "0e5150fc9b347b5ce0e28c1236093e6abc3933e42ad0e15a2c3414d0f4d8906d",
+      "en": "622c5bf34da4debf985dbab8846a2270d16c13359119e2daaf98ccd6ac25169b",
+      "englishText": "5b6825495fdae52f7e3289d50d2d066ebe0b25cd45a0a440ee9709fd2c6db5ef"
+    },
+    "skills/pet-motion-author/SKILL.md#description": {
+      "zh": "38c1f2e9450907b99f1be748e646b29f3e2236c8d4d4b295e553d2af174b368a",
+      "en": "c7316f9783a73c165c9a10f2ddc4273f6b5b8f983841ce5926fc36e027801993",
+      "englishText": "c7316f9783a73c165c9a10f2ddc4273f6b5b8f983841ce5926fc36e027801993"
+    },
+    "skills/pet-motion-author/agents/openai.yaml#default_prompt": {
+      "zh": "859268cd572a3ac9e365f8f9bb266e9413f06a5139537a3c98d0c6dc44e588ae",
+      "en": "fe760b19041a4c45975ae77d7149b619a857777a4f10e13ee3f6fc74fa64639c",
+      "englishText": "fe760b19041a4c45975ae77d7149b619a857777a4f10e13ee3f6fc74fa64639c"
+    },
+    "skills/pet-motion-author/agents/openai.yaml#display_name": {
+      "zh": "bed52e3133ccec7a0967194710933dc01e926d058b07035591d64dbf01d29dee",
+      "en": "325a75fe20143c6a65a4a88f4e8d7f1017e185ed3ce25c4e3aedf5ac2cd7f72f",
+      "englishText": "325a75fe20143c6a65a4a88f4e8d7f1017e185ed3ce25c4e3aedf5ac2cd7f72f"
+    },
+    "skills/pet-motion-author/agents/openai.yaml#short_description": {
+      "zh": "4307528ac7f0654aae43bd84c5da97d9a6a66a4727b1312f974ef9f782d30fc5",
+      "en": "70d89fa0a6891981948b6e9df77a9a23e4aafe4bfc40f1427e59088b89b9e82e",
+      "englishText": "70d89fa0a6891981948b6e9df77a9a23e4aafe4bfc40f1427e59088b89b9e82e"
+    },
+    "skills/pet-motion-review/SKILL.md": {
+      "zh": "f6a3775867c4a1fd7f81e4933d720320ff0ed4a8c13f9616be2b511f5f756358",
+      "en": "3088904f98af2f1fe5fe0f12e87be3abd6e68298654e25f8bc49fbe65e03e3b1",
+      "englishText": "48a0db2f3d86d1144ff17b27c141b3d83f5319a0f2e6f97b090da7cf3f1d9b07"
+    },
+    "skills/pet-motion-review/SKILL.md#description": {
+      "zh": "bfd983583cf66765557bc52da0a6a8b0d09a101a1d887bd0d31ac28be0457000",
+      "en": "119d451932d5b99db5dde82ccbff01881163ceeafc47d132d23011e86e3f4679",
+      "englishText": "119d451932d5b99db5dde82ccbff01881163ceeafc47d132d23011e86e3f4679"
+    },
+    "skills/pet-motion-review/agents/openai.yaml#default_prompt": {
+      "zh": "f398c6ad8cefe2869b30afd7463639ffb59f3106e0f2f82261b8e8477d129179",
+      "en": "072cb723bcacdfbd8f9b69a9b67533d9fa9dd86b3999c9432957ec14644ba5c4",
+      "englishText": "072cb723bcacdfbd8f9b69a9b67533d9fa9dd86b3999c9432957ec14644ba5c4"
+    },
+    "skills/pet-motion-review/agents/openai.yaml#display_name": {
+      "zh": "d141ff4255ded79b6855f01172704c17219136ac614737bf790772b2bff0c1c6",
+      "en": "50f5792ad9a289d15bccac1b693b9b93905a3b400b4ca90e1eb3c6f6a86077ce",
+      "englishText": "50f5792ad9a289d15bccac1b693b9b93905a3b400b4ca90e1eb3c6f6a86077ce"
+    },
+    "skills/pet-motion-review/agents/openai.yaml#short_description": {
+      "zh": "40a93bb26bebd49e0ce4ece9a6725aa28eeb5ee4a320923c9d0a4c22cd6ab4b4",
+      "en": "dacbb4b84edd274019b7e92517b0664d88bb6ed050fc46fd420ecfd738d36ffd",
+      "englishText": "dacbb4b84edd274019b7e92517b0664d88bb6ed050fc46fd420ecfd738d36ffd"
+    },
+    "skills/pet-pose-reference/SKILL.md": {
+      "zh": "ffbe7b15aad2d39b746d1cece380d4582aac40c3ca86600f21756bed8121f521",
+      "en": "d99a34357f28508d815fe61a517ccf08e059002de61845934743ff0b4ad533bd",
+      "englishText": "080509e43dba7e11dfa3551a526b0e7677918809f5a3adc51bde6f2527c56f25"
+    },
+    "skills/pet-pose-reference/SKILL.md#description": {
+      "zh": "8b4687ed73979dda5108cbe45eb7073cca0c21e7d4b08416a9faa027d237868c",
+      "en": "e9e3430ed76ce6b818144662d26c2680a5615556bf497254199de31759a45701",
+      "englishText": "e9e3430ed76ce6b818144662d26c2680a5615556bf497254199de31759a45701"
+    },
+    "skills/pet-pose-reference/agents/openai.yaml#default_prompt": {
+      "zh": "b76723bc5c8b9884ab7d3bd01e86ab6558599bacedf2d8ccef9d3e0c71511f37",
+      "en": "59c3f8e3bc9427d07545543178d4f37734d338e67ae9a85f7327ac75156646d1",
+      "englishText": "59c3f8e3bc9427d07545543178d4f37734d338e67ae9a85f7327ac75156646d1"
+    },
+    "skills/pet-pose-reference/agents/openai.yaml#display_name": {
+      "zh": "2835d97a9edb8a58b3975a5c2d81da91e68af4b7c1158ed46b3b8228b2cf6b30",
+      "en": "26b03fb642bbfe550bd50e2e3d49c3b70a298c14bc9cfa8cbf68c65f9efcab1d",
+      "englishText": "26b03fb642bbfe550bd50e2e3d49c3b70a298c14bc9cfa8cbf68c65f9efcab1d"
+    },
+    "skills/pet-pose-reference/agents/openai.yaml#short_description": {
+      "zh": "23db70ca7b226166faaf58a26852b7af29b43ab0d364c8fba91dba1e6ecb3db2",
+      "en": "07d42be0a62d4b64d2bd075628816f754a64e8214721fab056494097459063c4",
+      "englishText": "07d42be0a62d4b64d2bd075628816f754a64e8214721fab056494097459063c4"
+    },
+    "skills/pet-release-check/SKILL.md": {
+      "zh": "ad03c5f8150151c5622cfd4e61a215718b53955eb0d3fc9a479aa49b595f1cd4",
+      "en": "13c1c93853812d937f71b41cd5986e7185f75289950ed1494fa9e91c215cf4c5",
+      "englishText": "a1fca10edd0351340a3d97cb731e6100bb01769a4697b4e91a87ae09286872ab"
+    },
+    "skills/pet-release-check/SKILL.md#description": {
+      "zh": "22cc3b50c9c80444eaddbe1a3f9003dd71fd93d49ed1b5c0d8e5ce4bdcbcbeec",
+      "en": "a92be3524260cb49aef3e5795fca6fed57f44bf929f27d86a048a8f069b4a72d",
+      "englishText": "a92be3524260cb49aef3e5795fca6fed57f44bf929f27d86a048a8f069b4a72d"
+    },
+    "skills/pet-release-check/agents/openai.yaml#default_prompt": {
+      "zh": "ff8e2fa3a43dd8db214d1ee276a7fdb71757fedb093387136cf30462c501d9c9",
+      "en": "0caecf90ab2f00ecee5ad1be193793d55bed61a1086a2158b0eaf103adfbaa6d",
+      "englishText": "0caecf90ab2f00ecee5ad1be193793d55bed61a1086a2158b0eaf103adfbaa6d"
+    },
+    "skills/pet-release-check/agents/openai.yaml#display_name": {
+      "zh": "3dc1de1e897eeba9bfbf270e7b0e2e7e212b7e1c3c6d476c8404d2f5611a5bef",
+      "en": "8681ca2b6afddee7201905d27f114cfee7c9deab90f820e0d8f2a0c66d2c7d4a",
+      "englishText": "8681ca2b6afddee7201905d27f114cfee7c9deab90f820e0d8f2a0c66d2c7d4a"
+    },
+    "skills/pet-release-check/agents/openai.yaml#short_description": {
+      "zh": "02f5da561c052ea0261f2dbb1d381a4c21cce7f350455fe6b8ed945d25930a4a",
+      "en": "c09e302bd4743258bd1b6ecd2330dd4d46f77ad372182d17ec6a00cd7f5e738a",
+      "englishText": "c09e302bd4743258bd1b6ecd2330dd4d46f77ad372182d17ec6a00cd7f5e738a"
+    }
+  }
+}

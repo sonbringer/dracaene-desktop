@@ -1,5 +1,7 @@
 # 设计与审片单
 
+简体中文 · [English](en/review-template.md)
+
 需要留档时，把空模板复制到本机 `.local/reviews/`。先按[术语表](framework.md)讨论范围，再按[开发流程](motion-workflow.md)选择适用的检查。仅调整触发配置时可以省略画面分镜。
 
 ## 实现前

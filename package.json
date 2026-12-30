@@ -4,7 +4,10 @@
   "version": "0.1.0",
   "scripts": {
     "build": "node scripts/bundle.mjs .build/runtime",
-    "test": "node --test scripts/tests/motion.test.cjs scripts/tests/runtime.test.mjs scripts/tests/project.test.mjs",
+    "docs:status": "node scripts/docs.mjs status",
+    "docs:sync": "node scripts/docs.mjs sync",
+    "docs:check": "node scripts/docs.mjs check",
+    "test": "npm run docs:check && node --test scripts/tests/motion.test.cjs scripts/tests/runtime.test.mjs scripts/tests/project.test.mjs scripts/tests/docs.test.mjs",
     "test:desktop": "node --test scripts/tests/runtime.test.mjs",
     "test:mac": "zsh scripts/mac/check.sh",
     "package": "zsh scripts/mac/package.sh",

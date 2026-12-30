@@ -1,5 +1,7 @@
 # 本地偏好模板
 
+简体中文 · [English](en/preferences.example.md)
+
 每位开发者可以按需将此文件复制为仓库根目录下的 `.local/preferences.md`，在本机填写。没有偏好文件也可以按[开发流程](motion-workflow.md)工作。公开仓库只保留空模板。
 
 | 适用的角色、场景或设计 | 希望保留的效果 | 如何观察 | 例外与复核条件 |

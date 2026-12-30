@@ -1,5 +1,7 @@
 # 第三方组件与素材
 
+简体中文 · [English](THIRD_PARTY_NOTICES_EN.md)
+
 自有代码、脚本、文档和技能采用 [MIT](LICENSE)，可对照 [MIT 许可原文](https://opensource.org/license/mit)。依赖与角色相关权利各自独立。
 
 | 组件 | 用途 | 来源与许可 |

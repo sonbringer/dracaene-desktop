@@ -1,5 +1,7 @@
 # 从一张参考图摆出全身姿势
 
+简体中文 · [English](en/modeling.md)
+
 先按[理论与框架](framework.md)和[开发流程](motion-workflow.md)确定要复用或修订的全身姿势。在已获准使用的 PMX 模型上核对相机、骨骼和表情。运行时由 Three.js 读取本机模型，Blender 可用于独立复核。
 
 ## 1. 先还原画面条件

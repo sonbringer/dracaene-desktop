@@ -1,9 +1,11 @@
 ---
 name: pet-design
-description: 分析桌宠设计的层次、复用关系和修订影响。用于讨论新设计、寻找已有姿势或动作、调整触发入口或规划角色与行为变更，先确定哪些内容需要开发和锚定。
+description: 分析桌宠设计的层次、复用关系和修订影响。用于讨论新设计、寻找已有姿势或动作、调整触发入口或规划角色与行为变更，先确定哪些内容需要开发和锚定。 | Analyze designs, reuse and the impact of revisions before implementation.
 ---
 
 # 拆解设计
+
+简体中文 · [English](SKILL_EN.md)
 
 从仓库根目录读[理论与框架](../../doc/framework.md)和[开发流程](../../doc/motion-workflow.md)前两节。仅讨论时交付分析，保留工程原状。对已经确认的范围直接沿用，遇到影响实现的歧义再与美术监督核对。
 

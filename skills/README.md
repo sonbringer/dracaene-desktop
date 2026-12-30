@@ -1,5 +1,7 @@
 # 用 Agent 协作
 
+简体中文 · [English](README_EN.md)
+
 开发者可以直接阅读[理论与框架](../doc/framework.md)和[设计开发与维护流程](../doc/motion-workflow.md)。这里提供可选的技能入口。术语和步骤以文档为准，维护时遵循[文档规范](../doc/documentation.md)。
 
 ## 设计开发流程
@@ -37,9 +39,10 @@ flowchart TD
 | 只延长停留，保留抬手速度 | [pet-motion-author](pet-motion-author/SKILL.md) | 可回退的候选版本与本机预览 |
 | 换脚时为什么显得脚底在滑 | [pet-motion-review](pet-motion-review/SKILL.md) | 对照、差异时刻、技术回归与待确认范围 |
 | 核对公开文件和构建结果 | [pet-release-check](pet-release-check/SKILL.md) | 公开范围、许可、无素材构建与各平台证据 |
+| 哪些译文需要更新 | [pet-docs-sync](pet-docs-sync/SKILL.md) | 受影响的文档、译文核对、确认记录和验证 |
 
 在仓库根目录直接指定文件即可，例如「读 `skills/pet-design/SKILL.md`，分析这项设计能复用什么，先不实现」。也可以直接进入制作或审片，已有设计结论继续沿用，缺失的复用与范围检查按文档补齐。
 
-需要按名称触发技能时，把所需技能子目录复制到项目的 `.agents/skills/`，保留 `SKILL.md` 与 `agents/`。已有同名技能先比较。打开新会话核对可用技能。维护源文件时只改本目录，安装副本需另行同步。文档链接按本目录的源文件位置编写，使用安装副本时从仓库根目录查找 `doc/`。
+需要按名称触发技能时，把所需技能子目录复制到项目的 `.agents/skills/`，保留 `SKILL.md`、`SKILL_EN.md` 与 `agents/`。只有 `SKILL.md` 注册技能。已有同名技能先比较。打开新会话核对可用技能。维护源文件时只改本目录，安装副本需另行同步。文档链接按本目录的源文件位置编写，使用安装副本时从仓库根目录查找 `doc/`。
 
 [本地偏好模板](../doc/preferences.example.md)可选。请勿将填写后的内容、协作记忆或逐轮审片单放进技能。

@@ -1,42 +1,57 @@
 {
   "game": "绝区零",
+  "gameEn": "Zenless Zone Zero",
   "character": "德蕾琪娜（小挽昼）",
+  "characterEn": "德蕾琪娜 (小挽昼, the character featured in this demo)",
   "revision": 1,
   "status": "draft",
   "perspective": "项目对角色的理解，供选择和编排动作时参考。",
+  "perspectiveEn": "Our interpretation of the character, used as a guide when selecting and sequencing motions.",
   "features": [
     {
       "id": "maternal",
       "name": "母性",
-      "description": "温柔地照顾他人。对方不安时，先让人安心，再慢慢解释。"
+      "nameEn": "Maternal warmth",
+      "description": "温柔地照顾他人。对方不安时，先让人安心，再慢慢解释。",
+      "descriptionEn": "She cares for others gently. When someone feels uneasy, she puts them at ease before taking the time to explain."
     },
     {
       "id": "playful",
       "name": "童心",
-      "description": "会为小事雀跃，乐于和人玩闹，也愿意替孩子保守秘密。"
+      "nameEn": "Playfulness",
+      "description": "会为小事雀跃，乐于和人玩闹，也愿意替孩子保守秘密。",
+      "descriptionEn": "Little things delight her. She loves to play and will keep a child’s secret."
     },
     {
       "id": "mischievous",
       "name": "腹黑",
-      "description": "知道自己可爱，也懂得什么时候利用这一点。偶尔故意逗人，等着看对方的反应。"
+      "nameEn": "Mischief",
+      "description": "知道自己可爱，也懂得什么时候利用这一点。偶尔故意逗人，等着看对方的反应。",
+      "descriptionEn": "She knows she’s cute and when to use it to her advantage. Sometimes she teases people just to see how they react."
     },
     {
       "id": "emotionally_intelligent",
       "name": "情商高",
-      "description": "成熟、懂得分寸。察觉气氛变化时会适时换话题，给对方留余地。"
+      "nameEn": "Emotional intelligence",
+      "description": "成熟、懂得分寸。察觉气氛变化时会适时换话题，给对方留余地。",
+      "descriptionEn": "She is mature and tactful. When the mood shifts, she knows when to change the subject to give someone a graceful way out."
     },
     {
       "id": "guardian",
       "name": "守护者之心",
-      "description": "有保护欲。遇到危险时会主动站到同伴身前，替他们挡下威胁。"
+      "nameEn": "Protective instinct",
+      "description": "有保护欲。遇到危险时会主动站到同伴身前，替他们挡下威胁。",
+      "descriptionEn": "She wants to protect others. In danger, she steps in front of her companions to shield them."
     }
   ],
   "behaviors": [
     {
       "id": "charm_way_out",
       "name": "萌混过关",
+      "nameEn": "Charm her way out",
       "status": "proposed",
       "description": "被追问时，借装傻或撒娇把话题轻轻带过。",
+      "descriptionEn": "When pressed for answers, she plays innocent or acts cute to steer the conversation elsewhere.",
       "features": ["playful", "mischievous"],
       "trigger": null,
       "voice": {
