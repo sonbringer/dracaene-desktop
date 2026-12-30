@@ -1,0 +1,53 @@
+name: Source and builds
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  # These check names are required by the main ruleset.
+  test:
+    name: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm run check:source
+      - run: npm ci --ignore-scripts
+      - run: npm test
+      - run: npm run build
+  native:
+    name: native (${{ matrix.os }})
+    needs: test
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts
+      - run: npm test
+      - if: runner.os == 'macOS'
+        run: zsh scripts/mac/build.sh "$RUNNER_TEMP/小挽昼.app"
+      - if: runner.os == 'Windows'
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          dotnet restore desktop/windows/WanzhouPet.csproj --locked-mode -r win-x64
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          ./scripts/windows/build.ps1
+          ./scripts/windows/test.ps1

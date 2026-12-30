@@ -1,0 +1,6 @@
+{
+  "auto": { "intervalSeconds": [9, 18], "pool": ["blink"] },
+  "headPat": ["D01b"],
+  "manual": ["W01", "G02", "G01"],
+  "shortcut": "S04"
+}

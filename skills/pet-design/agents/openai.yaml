@@ -1,0 +1,4 @@
+interface:
+  display_name: "拆解桌宠设计"
+  short_description: "从设计目标判断涉及层次，检索可复用版本并列出变更影响和验收范围"
+  default_prompt: "使用 $pet-design 分析这项设计可以复用的姿势和动作，先与我核对本轮改动和保留范围。"

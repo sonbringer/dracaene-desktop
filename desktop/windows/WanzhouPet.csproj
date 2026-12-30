@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.17763.0</TargetFramework>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <NoWarn>$(NoWarn);WFO0003</NoWarn>
+    <RootNamespace>WanzhouPet</RootNamespace>
+    <AssemblyName>WanzhouPet</AssemblyName>
+    <Version>0.1.0</Version>
+    <ApplicationIcon>Assets\Pet.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <RestorePackagesWithLock>true</RestorePackagesWithLock>
+    <WanzhouTestBuild Condition="'$(WanzhouTestBuild)' == ''">false</WanzhouTestBuild>
+    <DefineConstants Condition="'$(WanzhouTestBuild)' == 'true'">$(DefineConstants);WIN002_TEST</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4443.33" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Assets\Pet.ico" />
+    <Resource Include="Assets\TrayOnDark.ico" />
+    <Resource Include="Assets\TrayOnLight.ico" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(WanzhouTestBuild)' != 'true'">
+    <Compile Remove="ClickProbe.cs;SelfTest.cs;ProcessGroupMetrics.cs;PetWindow.HostCheck.cs;PetWindow.CharacterCheck.cs;PetWindow.DailyCheck.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="$(MSBuildProjectDirectory)\..\..\.build\windows\runtime\stage.html" Link="runtime\stage.html" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="$(MSBuildProjectDirectory)\..\..\.build\windows\runtime\settings.json" Link="runtime\settings.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="$(MSBuildProjectDirectory)\..\..\.build\windows\runtime\ThirdParty.txt" Link="runtime\ThirdParty.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

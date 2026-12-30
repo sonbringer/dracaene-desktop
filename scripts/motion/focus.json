@@ -1,0 +1,10 @@
+{
+  "id": "focus",
+  "channels": ["chest", "head"],
+  "delays": {"head": 0.063},
+  "keys": [
+    {"at": 0, "name": "待机", "kind": "pose", "evidence": "authored", "values": [0, 0]},
+    {"at": 0.18, "name": "胸口先向前", "kind": "breakdown", "evidence": "authored", "values": [0.63, 0.44]},
+    {"at": 0.40, "name": "低头专注", "kind": "pose", "evidence": "authored", "values": [1, 1]}
+  ]
+}

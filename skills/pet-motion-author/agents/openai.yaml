@@ -1,0 +1,4 @@
+interface:
+  display_name: "制作桌宠动作"
+  short_description: "用骨骼和曲线复现实机动作，逐段调整节奏、道具和表情衔接"
+  default_prompt: "使用 $pet-motion-author 根据已确认的参考制作一版全身动作，先留作本机审片。"

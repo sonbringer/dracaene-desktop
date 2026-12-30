@@ -1,0 +1,50 @@
+{
+  "game": "绝区零",
+  "character": "德蕾琪娜（小挽昼）",
+  "revision": 1,
+  "status": "draft",
+  "perspective": "项目对角色的理解，供选择和编排动作时参考。",
+  "features": [
+    {
+      "id": "maternal",
+      "name": "母性",
+      "description": "温柔地照顾他人。对方不安时，先让人安心，再慢慢解释。"
+    },
+    {
+      "id": "playful",
+      "name": "童心",
+      "description": "会为小事雀跃，乐于和人玩闹，也愿意替孩子保守秘密。"
+    },
+    {
+      "id": "mischievous",
+      "name": "腹黑",
+      "description": "知道自己可爱，也懂得什么时候利用这一点。偶尔故意逗人，等着看对方的反应。"
+    },
+    {
+      "id": "emotionally_intelligent",
+      "name": "情商高",
+      "description": "成熟、懂得分寸。察觉气氛变化时会适时换话题，给对方留余地。"
+    },
+    {
+      "id": "guardian",
+      "name": "守护者之心",
+      "description": "有保护欲。遇到危险时会主动站到同伴身前，替他们挡下威胁。"
+    }
+  ],
+  "behaviors": [
+    {
+      "id": "charm_way_out",
+      "name": "萌混过关",
+      "status": "proposed",
+      "description": "被追问时，借装傻或撒娇把话题轻轻带过。",
+      "features": ["playful", "mischievous"],
+      "trigger": null,
+      "voice": {
+        "language": "zh-CN",
+        "source": "original",
+        "cues": ["feign_ignorance", "sleepy"],
+        "bundled": false
+      }
+    }
+  ]
+}

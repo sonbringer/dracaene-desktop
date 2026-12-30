@@ -1,0 +1,167 @@
+{
+  "game": "绝区零",
+  "character": "德蕾琪娜（小挽昼）",
+  "pitchConvention": "桌面镜头以平视为 0°，向下俯视为正。",
+  "motions": [
+    {
+      "id": "T02",
+      "name": "自然待机",
+      "type": "motion",
+      "scope": "full-body",
+      "revision": 1,
+      "status": "approved",
+      "defaultPitchDegrees": 20,
+      "loop": true,
+      "durationSeconds": 4,
+      "inspiration": "参照小挽昼在室内和街头站定时的待机动作。她双手自然垂在裙边，肩膀随呼吸轻轻起伏，偶尔眨眼。",
+      "uses": []
+    },
+    {
+      "id": "T03",
+      "name": "托腮微笑",
+      "type": "pose",
+      "scope": "full-body",
+      "revision": 1,
+      "status": "approved",
+      "defaultPitchDegrees": 20,
+      "inspiration": "参照好感剧情「所以说只要拿出气势就…！」中小挽昼聊电影时的神态。她双手轻握成拳，托在下巴两侧，嘴角微微上扬。",
+      "uses": []
+    },
+    {
+      "id": "T04",
+      "name": "持盾站姿",
+      "type": "pose",
+      "scope": "full-body",
+      "revision": 1,
+      "status": "approved",
+      "defaultPitchDegrees": 20,
+      "inspiration": "参照小挽昼在游戏中将四瓣花盾立在身侧的站姿。侧身扶盾、另一只手抬至肩旁和脚尖微翘的细节取自她的持盾插画。",
+      "uses": []
+    },
+    {
+      "id": "W01",
+      "name": "散步",
+      "type": "motion",
+      "scope": "full-body",
+      "revision": 6,
+      "status": "approved",
+      "defaultPitchDegrees": 20,
+      "loop": true,
+      "durationSeconds": 4.266666666666667,
+      "stepSeconds": 0.5333333333333333,
+      "stepsPerLoop": 8,
+      "inspiration": "参照同行任务中触发事件后，小挽昼与同伴一起走向目标时的特殊步频。后脚提跟，鞋尖稍留，再贴近地面向前送。该步频仅用于同行事件中的散步。",
+      "uses": [
+        {
+          "id": "T02",
+          "revision": 1,
+          "mode": "partial",
+          "detail": "起步前的站姿与足底基准"
+        }
+      ]
+    },
+    {
+      "id": "D01b",
+      "name": "花朵托腮",
+      "type": "motion",
+      "scope": "full-body",
+      "revision": 4,
+      "status": "approved",
+      "defaultPitchDegrees": 20,
+      "loop": false,
+      "durationSeconds": 3.06,
+      "inspiration": "双手在下巴两侧展开的手形参照 3.4 开场过场动画，抬手和放下的顺序同时参考剧情中双手托腮的镜头。",
+      "uses": [
+        {
+          "id": "T03",
+          "revision": 1,
+          "mode": "partial",
+          "detail": "躯干和双臂参数，手形另行求解"
+        },
+        {
+          "id": "T02",
+          "revision": 1,
+          "mode": "partial",
+          "detail": "保持待机下半身与落脚点"
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "name": "持盾微笑",
+      "type": "motion",
+      "scope": "full-body",
+      "revision": 5,
+      "status": "approved",
+      "defaultPitchDegrees": 20,
+      "loop": false,
+      "durationSeconds": 4.42,
+      "inspiration": "参照小挽昼的持盾插画。扶盾站稳后保持头部和手势不动，从平静过渡到插画里的微笑。",
+      "uses": [
+        {
+          "id": "T04",
+          "revision": 1,
+          "mode": "full",
+          "detail": "站稳后的全身持盾姿势，表情另行计时"
+        },
+        {
+          "id": "T02",
+          "revision": 1,
+          "mode": "partial",
+          "detail": "进入和退出时的身体姿势与表情"
+        }
+      ]
+    },
+    {
+      "id": "G01",
+      "name": "落盾藏身",
+      "type": "motion",
+      "scope": "full-body",
+      "revision": 4,
+      "status": "approved",
+      "defaultPitchDegrees": 20,
+      "loop": false,
+      "durationSeconds": 3.6,
+      "inspiration": "参照小挽昼在战斗中举盾防御的方向。落盾、藏在盾后和收盾的衔接根据桌宠场景推定。",
+      "uses": [
+        {
+          "id": "T02",
+          "revision": 1,
+          "mode": "partial",
+          "detail": "待机落脚点与身体起势"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "name": "坐盾",
+      "type": "motion",
+      "scope": "full-body",
+      "revision": 4,
+      "status": "approved",
+      "defaultPitchDegrees": 20,
+      "loop": false,
+      "durationSeconds": 9.3,
+      "holdSeconds": [
+        2.71,
+        6.71
+      ],
+      "seatedPitchDegrees": 2,
+      "inspiration": "坐姿参照角色界面中小挽昼坐在倒扣花盾上的姿势。放盾、落座和起身收盾的衔接根据画面推定。",
+      "uses": [
+        {
+          "id": "T04",
+          "revision": 1,
+          "mode": "partial",
+          "detail": "盾牌初始变换与左臂握点参数"
+        },
+        {
+          "id": "T02",
+          "revision": 1,
+          "mode": "partial",
+          "detail": "放盾与收盾时的待机姿势"
+        }
+      ]
+    }
+  ]
+}

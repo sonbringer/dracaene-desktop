@@ -1,0 +1,33 @@
+{
+  "name": "dracaene-desktop",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "build": "node scripts/bundle.mjs .build/runtime",
+    "test": "node --test scripts/tests/motion.test.cjs scripts/tests/runtime.test.mjs scripts/tests/project.test.mjs",
+    "test:desktop": "node --test scripts/tests/runtime.test.mjs",
+    "test:mac": "zsh scripts/mac/check.sh",
+    "package": "zsh scripts/mac/package.sh",
+    "dev:mac": "python3 -B scripts/dev.py",
+    "build:windows": "powershell.exe -NoProfile -File scripts/windows/build.ps1",
+    "test:windows": "powershell.exe -NoProfile -File scripts/windows/test.ps1",
+    "clip": "node scripts/motion/clip.cjs",
+    "review": "node scripts/review/run.mjs",
+    "check:source": "node scripts/check-source.mjs",
+    "compare": "node scripts/review/compare.mjs",
+    "package:windows": "powershell.exe -NoProfile -File scripts/windows/package.ps1"
+  },
+  "devDependencies": {
+    "playwright-core": "1.56.1",
+    "three": "0.160.1"
+  },
+  "license": "MIT",
+  "description": "独立 3D 桌宠与全身动作制作、审片工具",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sonbringer/dracaene-desktop.git"
+  }
+}
