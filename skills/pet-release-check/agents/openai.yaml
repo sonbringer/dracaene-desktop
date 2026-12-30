@@ -1,4 +1,4 @@
 interface:
-  display_name: "发布前核对"
-  short_description: "核对源码公开范围、第三方许可、无素材构建和双平台验收证据"
-  default_prompt: "使用 $pet-release-check 核对本地候选的公开范围和构建结果，列出未通过项，不发布。"
+  display_name: "发布前核对 | Check a release"
+  short_description: "核对源码公开范围、第三方许可、无素材构建和双平台验收证据 | Audit source and builds"
+  default_prompt: "$pet-release-check 核对本地候选的公开范围和构建结果，列出未通过项，不发布。 | Check local scope and builds. Report blockers without publishing."

@@ -1,5 +1,7 @@
 # 3D 桌宠框架 · 小挽昼演示
 
+简体中文 · [English](README_EN.md)
+
 想让最喜欢的角色小挽昼在桌面陪伴我工作。
 
 我是 Agent 工程师，出于个人学习的目的发起了这个非营利项目。我希望通过开源这套桌宠框架，分享和学习 3D 美术的[制作方法](doc/framework.md)。
@@ -32,8 +34,8 @@
 
 - [`desktop/`](desktop) 存放动画引擎、角色绑定和各平台的桌面窗口。
 - [`scripts/`](scripts) 提供动作制作、审片、测试和打包工具。
-- [`doc/`](doc) 记录理论框架、制作方法和审片方法。
-- [`skills/`](skills) 把开发流程整理成可供 Agent 复用的技能。
+- [`doc/`](doc/documentation.md) 记录理论框架、制作方法和审片方法。
+- [`skills/`](skills/README.md) 把开发流程整理成可供 Agent 复用的技能。
 
 ## 我和 Codex 怎么做一个动作
 

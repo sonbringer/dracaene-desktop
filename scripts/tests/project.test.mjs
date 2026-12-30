@@ -24,7 +24,7 @@ test('links, skill routes and launch commands resolve in a clean checkout',()=>{
     }
   }
   const skills=files.filter(s=>s.endsWith('/SKILL.md'))
-  for(const name of ['pet-design','pet-pose-reference','pet-motion-author','pet-motion-review','pet-release-check']){
+  for(const name of ['pet-design','pet-pose-reference','pet-motion-author','pet-motion-review','pet-release-check','pet-docs-sync']){
     assert.ok(skills.includes('skills/'+name+'/SKILL.md'),name)
   }
   for(const file of skills){
@@ -33,7 +33,7 @@ test('links, skill routes and launch commands resolve in a clean checkout',()=>{
     assert.ok(read('skills/'+name+'/agents/openai.yaml').includes('$'+name+' '))
     assert.ok(read('AGENTS.md').includes(file))
     assert.ok(read('skills/README.md').includes(name+'/SKILL.md'),name)
-    const docs=name==='pet-release-check'?['release','documentation']:['framework','motion-workflow']
+    const docs=name==='pet-docs-sync'?['documentation','framework']:name==='pet-release-check'?['release','documentation']:['framework','motion-workflow']
     for(const target of docs){
       assert.ok(read(file).includes('](../../doc/'+target+'.md)'),file+' -> '+target)
     }

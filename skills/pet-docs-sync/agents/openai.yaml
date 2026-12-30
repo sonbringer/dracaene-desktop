@@ -1,0 +1,4 @@
+interface:
+  display_name: "同步双语文档 | Sync docs"
+  short_description: "定位、翻译并核对文档改动 | Check and sync doc changes"
+  default_prompt: "$pet-docs-sync 定位过期译文，核对后逐项确认。 | Find stale translations and confirm each after review."

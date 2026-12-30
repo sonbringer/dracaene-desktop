@@ -1,9 +1,11 @@
 ---
 name: pet-pose-reference
-description: 从录屏或截图提取桌宠全身姿势、机位、受力与事件时刻。用于拆解指定参照、分析遮挡和半身画面，或在 Blender 中辅助核对。
+description: 从录屏或截图提取桌宠全身姿势、机位、受力与事件时刻。用于拆解指定参照、分析遮挡和半身画面，或在 Blender 中辅助核对。 | Extract full-body poses, camera, support and timing from gameplay references.
 ---
 
 # 拆解参照
+
+简体中文 · [English](SKILL_EN.md)
 
 从仓库根目录读[理论与框架](../../doc/framework.md)和[开发流程](../../doc/motion-workflow.md)。沿用设计结论，缺失时先按流程前两节查[收录目录](../../doc/motions.json)、核对复用范围。只讨论原理时给出观察结论即可。
 

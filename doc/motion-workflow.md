@@ -1,5 +1,7 @@
 # 设计开发与维护流程
 
+简体中文 · [English](en/motion-workflow.md)
+
 美术监督提出设计、提供参照并决定是否锚定。开发者负责检索、实现、对照和回归。先读[项目术语与层次](framework.md)。需要记录时，可选用[审片单](review-template.md)中的相关项目。
 
 ## 1. 讨论设计
@@ -20,6 +22,8 @@
 node scripts/motion/catalog.cjs
 node scripts/motion/catalog.cjs T04
 ```
+
+命令使用中文标签，可按 ID 在目录中查找英文名称和说明。输出的复用、直接影响、间接影响与触发配置分别列出依赖、使用方和默认入口。
 
 按场景、姿势、接触关系与节奏对照[收录目录](motions.json)，再查[姿势参数](../desktop/runtime/poses.js)、[动作求值](../desktop/runtime/actions.js)和[控制器](../desktop/runtime/controller.js)。工具读取已登记的依赖，无法自动推断代码里的关系。共享求解器、过渡、表情和相机有改动时，另查调用方并扩大回归范围。
 

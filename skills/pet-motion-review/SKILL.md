@@ -1,9 +1,11 @@
 ---
 name: pet-motion-review
-description: 对照实机审看桌宠姿势和动作，定位节奏、穿模、脚滑、遮挡或衔接问题。核对变更影响，在美术监督明确认可具体版本和范围后处理锚定与收录。
+description: 对照实机审看桌宠姿势和动作，定位节奏、穿模、脚滑、遮挡或衔接问题。核对变更影响，在美术监督明确认可具体版本和范围后处理锚定与收录。 | Compare poses and motions with gameplay and register explicitly approved revisions.
 ---
 
 # 审片与锚定
+
+简体中文 · [English](SKILL_EN.md)
 
 从仓库根目录读[理论与框架](../../doc/framework.md)和[开发流程](../../doc/motion-workflow.md)。对照[收录目录](../../doc/motions.json)确认审片对象、候选版本和上一个锚定版本。缺少设计范围或依赖检查时，先按流程前两节补齐。
 

@@ -1,5 +1,7 @@
 # 文档规范
 
+简体中文 · [English](en/documentation.md)
+
 开发者从[理论与框架](framework.md)判断设计涉及的层次，按[设计开发与维护流程](motion-workflow.md)完成工作。所有必要步骤、判断条件和验证方法都写在 `doc/`。使用 Agent 时，可通过[技能入口](../skills/README.md)找到同一套方法。
 
 ## 每个问题有一个维护位置
@@ -22,3 +24,20 @@
 - 项目只提供[偏好模板](preferences.example.md)。需要时将副本放在 `.local/preferences.md`。使用前确认适用场景，若与当前设计冲突，向美术监督说明差异。
 - 协作记录、逐轮反馈、未锚定的候选和审片单放在 `.local/reviews/`。生成文件放在 `.build/`。两处均由仓库的默认忽略规则排除。公开 PR 只概括与设计有关的变更、验证结果和锚定范围。
 - 提交前检查 `git status --short` 和 `git diff --cached`。用 `git check-ignore -v .local/preferences.md` 检查忽略规则，用 `git ls-files -- .local/` 确认没有已跟踪文件。按[贡献指南](../CONTRIBUTING.md)验证公开清单、交叉链接和测试。自动检查无法识别写在公开文件里的个人观察，仍需逐项阅读差异。
+
+## 同步一项改动
+
+中文为语义基准。英文贡献者可以先写英文提案。若改变含义，请与维护者或 Agent 在同一 PR 中同步中文，再核对两种语言。仅润色英文无需改中文。在仓库根目录使用 Node.js，命令离线运行，不需要模型、翻译服务或 Agent。可选用 [pet-docs-sync](../skills/pet-docs-sync/SKILL.md)。
+
+1. 用 `npm run docs:status` 列出新增、删除、过期和结构问题。对照 `git diff` 和 `git diff --cached` 找到修改的段落。查看贡献时对比目标分支。状态和检查命令只读。`ZH` 表示中文修改且英文措辞未变，`EN` 表示英文修改，`BOTH` 表示双方都改过，`NEW` 和 `REMOVED` 表示新增和删除。
+2. 对照[术语表](framework.md)核对改变的段落、示例、依赖和引用方。翻译说明及注释，保持命令、代码、ID、版本和关键数值一致。保留真实目录和按钮原文，必要时补充解释。逐页试走导航，确认实机观察、推定、拟议、试用与已验收的范围没有变化。
+3. 审完后用 `npm run docs:sync -- README.md` 确认指定文件，替换成实际路径。命令只记录核对结果，不生成译文。只改英文也要确认。仅中文变动时普通确认会拒绝。如果只是中文标点或格式修订且英文确实可沿用，用 `npm run docs:sync -- README.md --unchanged "Chinese punctuation only"` 为该项写明实际理由。理由公开可见，不能包含私有记录。没有批量确认入口。
+4. 执行 `npm run docs:check` 和 `npm test`。检查文档、[同步记录](i18n.json)与文件清单的差异，一起暂存。按[贡献指南](../CONTRIBUTING.md)核对索引。评审人需确认翻译含义、例外理由和覆盖范围。CI 检查结构和过期状态，无法判断两段文字的语义等价性。
+
+## 文件与记录
+
+- 根目录与技能说明的英文文件用 `README_EN.md` 这样的后缀。`doc/*.md` 放到 `doc/en/` 下同名位置。首个标题后空一行，参照本页的格式互链两种语言，正文链接到同语言页面和对应小节。共享源码、许可原文、目录数据和外部链接保留原目标。示例用行内代码或带语言的代码块，使用普通 Markdown 行内链接和井号标题。
+- 技能只注册 `SKILL.md`，同目录 `SKILL_EN.md` 只供阅读。描述与 `agents/openai.yaml` 中的每个字段用 ` | ` 分隔两种语言，调用标识保持不变。`AGENTS.md` 用 `<!-- English -->`分隔两节，PR 模板逐行以 ` / ` 分隔。
+- [收录目录](motions.json)和[角色草案](character.json)各自保留一份。给中文说明增加同级 `En` 后缀字段，如 `nameEn`、`detailEn`。保留原字段。版本、时长、角度、依赖、枚举及语音语言只存一次。结构化说明与技能界面按字段比对，状态输出带 ID 的位置。确认文件会一起校验该文件的变动。例外请用状态给出的单项，如 `npm run docs:sync -- "doc/motions.json#motions.T03.name" --unchanged "Chinese typography only"`。
+- 新增时先在 `.gitignore` 精确放行目录和文件，建立双向链接，按上面的方式确认。删除时先删除两种语言和对应放行项，修复引用，再用 `npm run docs:sync -- doc/old.md --remove` 删除旧记录。改名也按删除和新增处理。共享文件中已移除的字段随文件一起确认。
+- 同步记录保存核对时两种内容的 SHA-256 摘要，按 UTF-8 读取，换行统一为 LF，不依赖 Git 对象格式。另记英文折叠空白后的摘要，避免靠增加空行确认中文改动。记录不包含自身。不要删除记录重新初始化来消除过期提示。解决冲突时保留上次确认记录，核对变更后重跑指定项。

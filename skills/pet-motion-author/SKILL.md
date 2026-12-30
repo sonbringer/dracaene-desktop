@@ -1,9 +1,11 @@
 ---
 name: pet-motion-author
-description: 按确认的设计制作或修订桌宠全身姿势与动作。用于实现骨骼曲线、表情、接触、步态和回待机衔接，交付可审片的候选版本。
+description: 按确认的设计制作或修订桌宠全身姿势与动作。用于实现骨骼曲线、表情、接触、步态和回待机衔接，交付可审片的候选版本。 | Author or revise full-body poses and motions for local review.
 ---
 
 # 制作候选版本
+
+简体中文 · [English](SKILL_EN.md)
 
 从仓库根目录读[理论与框架](../../doc/framework.md)和[开发流程](../../doc/motion-workflow.md)。先核对[收录目录](../../doc/motions.json)和本轮设计结论。未确定复用、保留项或受影响对象时，先按流程前两节补齐。只问原理时不改工程。
 

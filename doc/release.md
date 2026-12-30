@@ -1,5 +1,7 @@
 # 发布前检查
 
+简体中文 · [English](en/release.md)
+
 当前版本列在[更新记录](../CHANGELOG.md)。源码、平台试用包与正式签名的分发包分别验收。GitHub Actions 运行 Linux 测试和 Windows 构建与自测，不上传产物，不创建 Release。
 
 ## 1. 确认候选

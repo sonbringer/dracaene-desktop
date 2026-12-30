@@ -1,4 +1,4 @@
 interface:
-  display_name: "审片与锚定"
-  short_description: "同步对照实机和桌宠，复核动作节奏、承重、遮挡和待机衔接"
-  default_prompt: "使用 $pet-motion-review 审看本轮候选并列出最需要回看的时刻，等待美术确认。"
+  display_name: "审片与锚定 | Review a motion"
+  short_description: "同步对照实机和桌宠，复核动作节奏、承重、遮挡和待机衔接 | Check timing and transitions"
+  default_prompt: "$pet-motion-review 审看本轮候选并列出最需要回看的时刻，等待美术确认。 | Review this candidate, list key timestamps and wait for art approval."
