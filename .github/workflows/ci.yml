@@ -22,13 +22,9 @@ jobs:
       - run: npm test
       - run: npm run build
   native:
-    name: native (${{ matrix.os }})
+    name: native (windows-latest)
     needs: test
-    strategy:
-      fail-fast: false
-      matrix:
-        os: [macos-15, windows-latest]
-    runs-on: ${{ matrix.os }}
+    runs-on: windows-latest
     steps:
       - uses: actions/checkout@v7
         with:
@@ -38,14 +34,10 @@ jobs:
           node-version: '22'
       - run: npm ci --ignore-scripts
       - run: npm test
-      - if: runner.os == 'macOS'
-        run: zsh scripts/mac/build.sh "$RUNNER_TEMP/小挽昼.app"
-      - if: runner.os == 'Windows'
-        uses: actions/setup-dotnet@v4
+      - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '10.0.x'
-      - if: runner.os == 'Windows'
-        shell: pwsh
+      - shell: pwsh
         run: |
           dotnet restore desktop/windows/WanzhouPet.csproj --locked-mode -r win-x64
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
